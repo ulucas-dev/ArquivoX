@@ -1,1 +1,24 @@
+# Dependências
+node_modules/
 
+# Ficheiros privados
+.env
+.env.*
+!.env.example
+
+# Builds e resultados
+dist/
+build/
+.next/
+coverage/
+
+# Cache
+.cache/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema
+.DS_Store
+Thumbs.db
